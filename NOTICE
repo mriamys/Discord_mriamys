@@ -1,0 +1,13 @@
+Discord Mriamys Bot
+Copyright 2026 mriamys
+
+This product was originally created by mriamys
+(https://github.com/mriamys/Discord_mriamys).
+
+If you use, modify, or redistribute this project, you must retain this
+NOTICE file and preserve attribution to the original author in accordance
+with the Apache License, Version 2.0.
+
+Third-party assets included in this repository:
+- Roboto fonts (assets/fonts/): Licensed under the Apache License, Version 2.0.
+- Trivia dataset (База КХСМ.csv): Third-party trivia question dataset; not covered by the author's original source code copyright.
